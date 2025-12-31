@@ -15,62 +15,96 @@ body {
 .container {
     color: white;
     width: 306px;
-    height: 305px;
+    height: 339px;
     background: linear-gradient(to right, rgb(59, 124, 245), rgb(213, 105, 255));
     border-radius: 12px;
-    
+
 }
+
 h1 {
-    margin-top:22px ;
+    margin-top: 22px;
     text-align: center;
     padding-bottom: 9px;
 }
-h3{
+
+h3 {
     text-align: center;
     padding-bottom: 9px;
 }
-form .inputs{
+
+form .inputs {
+    outline: none;
     width: 80%;
     margin-left: 30px;
 }
 
-form  .transparent {
-    margin-top:22px ;
+.input-box {
+    position: relative;
+    margin-top: 12px;
+}
+
+.input-box input {
+    outline: none;
+
+}
+
+.input-box label {
+    position: absolute;
+    font-size: 13.5px;
+    left: 10px;
+    top: 50%;
+    transition: 0.3s ease;
+
+}
+.input-box input:focus + label {
+  top: 1px;
+  font-size: 12px;
+  left: 3px;
+}
+
+form .transparent {
+    margin-top: 22px;
     background-color: transparent;
     border: none;
     border-bottom: 2px solid white;
     width: 100%;
 
 }
-form .checkboxs{
+
+form .checkboxs {
     margin-top: 19px;
     margin-bottom: 19px;
     font-size: 12px;
 }
-.checkboxs a{
+
+.checkboxs a {
     padding-left: 40px;
     margin-top: 16px;
     text-decoration: none;
 }
-.sigin_container{
- margin-top: 10px;
+
+.sigin_container {
+    margin-top: 10px;
 }
-.signin{
+
+.signin {
     margin-top: 12px;
     width: 100%;
-    background-color: rgb(183, 60, 255);
+     background: linear-gradient(to right, rgb(238, 172, 74), rgb(59, 202, 245) );
     color: black;
     text-align: center;
     border-radius: 4px;
     height: 29px;
     padding-top: 5px;
 }
-.signup{
+
+.signup {
     padding-top: 5px;
     font-size: 12.80px;
     text-align: center;
-    
+
 }
-.signup a{
-text-decoration: none;
+
+.signup a {
+    text-decoration: none;
 }
