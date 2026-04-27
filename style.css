@@ -48,6 +48,9 @@ form .inputs {
 
 }
 
+
+
+
 .input-box label {
     position: absolute;
     font-size: 13.5px;
@@ -56,7 +59,8 @@ form .inputs {
     transition: 0.3s ease;
 
 }
-.input-box input:focus + label {
+.input-box input:focus + label,
+.input-box input:not(:placeholder-shown)+label {
   top: 1px;
   font-size: 12px;
   left: 3px;
